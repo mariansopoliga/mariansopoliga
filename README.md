@@ -1,15 +1,34 @@
-# 👋 Hi, I'm Marián Sopoliga
+# Marián Sopoliga
 
-I'm transitioning into IT from a 20+ year career in customer service, operations, and photography.
+**ERP konzultant | HELIOS iNuvio · implementace · konfigurace · školení**
 
-Currently focused on:
-- ✅ Manual Software Testing
-- 🧪 Bug Reporting, Test Cases (TestRail, JIRA)
-- 🐍 Python (via Engeto Academy)
-- 🤖 Exploring AI and prompt-based workflows
+Olomouc a okolí · čeština, slovenština, angličtina (C1) · otevřen novým příležitostem
 
-🌍 Multilingual: Slovak, Czech, English (C1)  
-📍 Based in Czech Republic | Open to remote & relocation  
-📫 [LinkedIn Profile](https://www.linkedin.com/in/marian-sopoliga/)
+## Co dělám
 
-> Actively looking for junior QA, content evaluation, or digital support roles.
+- **Implementace a konfigurace HELIOS iNuvio** – Sklady, Fakturace, Pokladna, Banka, Účetnictví, Mzdy, Majetek, Pokladní prodej, Personalistika, Doprava
+- **Slovenská e-fakturace** – Helios e-Link, AVAplace, AVA Agent, Inuvio Server, Peppol
+- **SQL Server Management Studio** – databáze, zálohy a obnova, SQL dotazy, uživatelé a přístupy
+- **Školení uživatelů**, technické zápisy a dokumentace
+
+**Certifikace:** Odborný konzultant HELIOS iNuvio – ekonomická a logistická část (Asseco Solutions CZ, leden 2026)
+
+## Odvedeno – vlastní aplikace na evidenci práce
+
+Aplikaci vyvíjím pro svou každodenní konzultantskou praxi s pomocí AI (Claude). Měření času na úkolech a podúkolech, pracovní zápisy, denní výkaz do Heliosu, fakturace a statistiky – na počítači i na telefonu.
+
+👉 [Popis a ukázky aplikace](https://github.com/mariansopoliga/odvedeno)
+
+## Předtím
+
+- 22 let na manažerských pozicích v mezinárodním, přísně regulovaném prostředí (Irsko, Seychely, ČR, SR, Maďarsko) – finanční reporting, compliance, vedení a školení týmů
+- 10 let vlastní fotografické podnikání
+- SAP CRM v zákaznické podpoře v energetice
+
+## Starší projekty
+
+Python (Engeto Academy) a testování softwaru – jsou v archivu repozitářů.
+
+---
+
+Kontakt: [LinkedIn](https://www.linkedin.com/in/marian-sopoliga/)
