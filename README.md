@@ -27,7 +27,7 @@ Aplikaci vyvíjím pro svou každodenní konzultantskou praxi s pomocí AI (Clau
 
 ## Starší projekty
 
-Python (Engeto Academy) a testování softwaru – jsou v archivu repozitářů.
+Python (Engeto Academy) a testování softwaru – najdete je níže v seznamu repozitářů.
 
 ---
 
