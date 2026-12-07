@@ -17,7 +17,7 @@ Olomouc a okolí · čeština, slovenština, angličtina (C1) · otevřen novým
 
 Aplikaci vyvíjím pro svou každodenní konzultantskou praxi s pomocí AI (Claude). Měření času na úkolech a podúkolech, pracovní zápisy, denní výkaz do Heliosu, fakturace a statistiky – na počítači i na telefonu.
 
-👉 [Popis a ukázky aplikace](https://github.com/mariansopoliga/mariansopoliga/tree/main/odvedeno)
+👉 [Popis a ukázky aplikace](https://github.com/mariansopoliga/Odvedeno)
 
 ## Předtím
 
